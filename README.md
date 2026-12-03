@@ -32,8 +32,16 @@ Pure Python, stdlib only. No dependencies.
 
 ### Installation
 
+Install `pipx` first if it is not already available on your system. From the repository root, install `vblvm` with:
+
 ```bash
 pipx install -e .
+```
+
+Check that the command is available:
+
+```bash
+vblvm --help
 ```
 
 For development (run directly from the repo):
@@ -249,8 +257,16 @@ MIT
 
 ### Установка
 
+Если `pipx` ещё не установлен, сначала установите его пакетным менеджером своего дистрибутива. Затем из корня репозитория выполните:
+
 ```bash
 pipx install -e .
+```
+
+Проверьте, что команда доступна:
+
+```bash
+vblvm --help
 ```
 
 Для разработки (запуск прямо из репозитория):

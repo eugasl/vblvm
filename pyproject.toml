@@ -1,0 +1,16 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "vblvm"
+version = "0.1.0"
+description = "Lightweight utility for managing local VirtualBox VMs on Linux"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+vblvm = "vblvm.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["vblvm"]
